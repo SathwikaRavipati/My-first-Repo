@@ -18,6 +18,6 @@ public class GreetingController {
     public String welcome(
             @RequestParam(defaultValue = "Guest") String name) {
 
-        return "Welcome " + name;
+        return "Welcome ";
     }
 }
